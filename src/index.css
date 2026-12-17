@@ -1,0 +1,279 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --color-background: #f8f9ff;
+  --color-on-background: #0b1c30;
+  --color-surface: #f8f9ff;
+  --color-surface-bright: #f8f9ff;
+  --color-surface-dim: #cbdbf5;
+  --color-surface-variant: #d3e4fe;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #eff4ff;
+  --color-surface-container: #e5eeff;
+  --color-surface-container-high: #dce9ff;
+  --color-surface-container-highest: #d3e4fe;
+  --color-on-surface: #0b1c30;
+  --color-on-surface-variant: #3c4a3d;
+  --color-surface-tint: #006d32;
+
+  --color-primary: #006d32;
+  --color-primary-container: #00d166;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #005324;
+  --color-primary-fixed: #64ff92;
+  --color-primary-fixed-dim: #30e375;
+  --color-on-primary-fixed: #00210b;
+  --color-on-primary-fixed-variant: #005224;
+  --color-inverse-primary: #30e375;
+
+  --color-secondary: #0059bb;
+  --color-secondary-container: #0070ea;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #fefcff;
+  --color-secondary-fixed: #d8e2ff;
+  --color-secondary-fixed-dim: #adc7ff;
+  --color-on-secondary-fixed: #001a41;
+  --color-on-secondary-fixed-variant: #004493;
+
+  --color-tertiary: #565e74;
+  --color-tertiary-container: #aeb5cf;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #3f475c;
+  --color-tertiary-fixed: #dae2fd;
+  --color-tertiary-fixed-dim: #bec6e0;
+  --color-on-tertiary-fixed: #131b2e;
+  --color-on-tertiary-fixed-variant: #3f465c;
+
+  --color-outline: #59685a;
+  --color-outline-variant: #bbcbb9;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  --color-warning: #b45309;
+  --color-warning-container: #fef3c7;
+
+  --color-inverse-surface: #213145;
+  --color-inverse-on-surface: #eaf1ff;
+}
+
+.dark {
+  --color-background: #08121f;
+  --color-on-background: #eaf1ff;
+  --color-surface: #08121f;
+  --color-surface-bright: #162436;
+  --color-surface-dim: #050b14;
+  --color-surface-variant: #1e3148;
+  --color-surface-container-lowest: #0d1a2b;
+  --color-surface-container-low: #112034;
+  --color-surface-container: #162840;
+  --color-surface-container-high: #1c324f;
+  --color-surface-container-highest: #233c5d;
+  --color-on-surface: #eaf1ff;
+  --color-on-surface-variant: #b7c8bc;
+  --color-surface-tint: #30e375;
+
+  --color-primary: #30e375;
+  --color-primary-container: #00d166;
+  --color-on-primary: #003917;
+  --color-on-primary-container: #002910;
+  --color-primary-fixed: #64ff92;
+  --color-primary-fixed-dim: #30e375;
+  --color-on-primary-fixed: #00210b;
+  --color-on-primary-fixed-variant: #005224;
+  --color-inverse-primary: #006d32;
+
+  --color-secondary: #6ba5ff;
+  --color-secondary-container: #0059bb;
+  --color-on-secondary: #00295c;
+  --color-on-secondary-container: #eaf1ff;
+  --color-secondary-fixed: #d8e2ff;
+  --color-secondary-fixed-dim: #adc7ff;
+  --color-on-secondary-fixed: #001a41;
+  --color-on-secondary-fixed-variant: #004493;
+
+  --color-tertiary: #bec6e0;
+  --color-tertiary-container: #3f465c;
+  --color-on-tertiary: #283044;
+  --color-on-tertiary-container: #dae2fd;
+
+  --color-outline: #8fa3b0;
+  --color-outline-variant: #31475e;
+
+  --color-error: #ffb4ab;
+  --color-error-container: #690005;
+  --color-on-error: #690005;
+  --color-on-error-container: #ffdad6;
+
+  --color-warning: #fbbf24;
+  --color-warning-container: #451a03;
+
+  --color-inverse-surface: #eaf1ff;
+  --color-inverse-on-surface: #0b1c30;
+}
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-on-background: var(--color-on-background);
+  --color-surface: var(--color-surface);
+  --color-surface-bright: var(--color-surface-bright);
+  --color-surface-dim: var(--color-surface-dim);
+  --color-surface-variant: var(--color-surface-variant);
+  --color-surface-container-lowest: var(--color-surface-container-lowest);
+  --color-surface-container-low: var(--color-surface-container-low);
+  --color-surface-container: var(--color-surface-container);
+  --color-surface-container-high: var(--color-surface-container-high);
+  --color-surface-container-highest: var(--color-surface-container-highest);
+  --color-on-surface: var(--color-on-surface);
+  --color-on-surface-variant: var(--color-on-surface-variant);
+  --color-surface-tint: var(--color-surface-tint);
+
+  --color-primary: var(--color-primary);
+  --color-primary-container: var(--color-primary-container);
+  --color-on-primary: var(--color-on-primary);
+  --color-on-primary-container: var(--color-on-primary-container);
+  --color-primary-fixed: var(--color-primary-fixed);
+  --color-primary-fixed-dim: var(--color-primary-fixed-dim);
+  --color-on-primary-fixed: var(--color-on-primary-fixed);
+  --color-on-primary-fixed-variant: var(--color-on-primary-fixed-variant);
+  --color-inverse-primary: var(--color-inverse-primary);
+
+  --color-secondary: var(--color-secondary);
+  --color-secondary-container: var(--color-secondary-container);
+  --color-on-secondary: var(--color-on-secondary);
+  --color-on-secondary-container: var(--color-on-secondary-container);
+  --color-secondary-fixed: var(--color-secondary-fixed);
+  --color-secondary-fixed-dim: var(--color-secondary-fixed-dim);
+  --color-on-secondary-fixed: var(--color-on-secondary-fixed);
+  --color-on-secondary-fixed-variant: var(--color-on-secondary-fixed-variant);
+
+  --color-tertiary: var(--color-tertiary);
+  --color-tertiary-container: var(--color-tertiary-container);
+  --color-on-tertiary: var(--color-on-tertiary);
+  --color-on-tertiary-container: var(--color-on-tertiary-container);
+  --color-tertiary-fixed: var(--color-tertiary-fixed);
+  --color-tertiary-fixed-dim: var(--color-tertiary-fixed-dim);
+  --color-on-tertiary-fixed: var(--color-on-tertiary-fixed);
+  --color-on-tertiary-fixed-variant: var(--color-on-tertiary-fixed-variant);
+
+  --color-outline: var(--color-outline);
+  --color-outline-variant: var(--color-outline-variant);
+
+  --color-error: var(--color-error);
+  --color-error-container: var(--color-error-container);
+  --color-on-error: var(--color-on-error);
+  --color-on-error-container: var(--color-on-error-container);
+  --color-warning: var(--color-warning);
+  --color-warning-container: var(--color-warning-container);
+
+  --color-inverse-surface: var(--color-inverse-surface);
+  --color-inverse-on-surface: var(--color-inverse-on-surface);
+
+  --font-headline: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-label: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    min-height: 100dvh;
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-body);
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    outline-color: var(--color-primary);
+  }
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.glass-card {
+  background: color-mix(in srgb, var(--color-surface-container-lowest) 70%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.text-label-md {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.text-body-sm {
+  font-size: 0.875rem;
+  line-height: 1.35rem;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.ring-progress {
+  transition: stroke-dashoffset 650ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sheet-enter {
+  animation: sheetFadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes sheetFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.water-alert-card {
+  background-color: #0059bb;
+  color: #ffffff;
+}
+
+.water-alert-card-closed {
+  background-color: #1e3148;
+  color: #eaf1ff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring-progress,
+  .sheet-enter,
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

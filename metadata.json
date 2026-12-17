@@ -1,0 +1,8 @@
+{
+  "name": "EcoSync",
+  "description": "Smart home energy and water monitoring dashboard with interactive appliance controls, usage analytics, and automated peak-saving routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
